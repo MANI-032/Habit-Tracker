@@ -1,0 +1,10 @@
+# Habit Tracker Spec
+- Stack: React + Vite + TypeScript + Tailwind CSS (single-page client app, no backend).
+- Persistence: localStorage under key `habit_tracker_v1` with schema version check.
+- Core features:
+  1. Add, rename, archive, delete, and reorder habits (daily target or X times/week).
+  2. Interactive 7-day and 30-day completion matrix + today toggle.
+  3. Current streak, best streak, and completion % calculation (handle local YYYY-MM-DD dates accurately; no UTC off-by-one bugs).
+  4. JSON export/import with validation + Reset Demo Data button.
+  5. Clean light/dark theme toggle, keyboard-accessible checkboxes, empty states.
+- Constraints: Keep components modular under `src/components/` and date helpers in `src/utils/dates.ts`. Do not add external auth or paid APIs.
