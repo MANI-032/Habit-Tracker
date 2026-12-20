@@ -325,6 +325,10 @@ export function useHabits() {
     } else {
       root.classList.remove('dark');
     }
+    const themeMeta = document.getElementById('theme-color-meta');
+    if (themeMeta) {
+      themeMeta.setAttribute('content', store.theme === 'dark' ? '#020617' : '#f8fafc');
+    }
   }, [store.theme]);
 
   useEffect(() => {
